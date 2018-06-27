@@ -7,3 +7,4 @@ Feature:
 4. Different tag can be assigned to each problems.
 5. Content can be changed and selected by condition easily in sheet.
 
+![Screenshot](https://github.com/superzgc/CodeStorage/blob/master/githubPic.jpg)
